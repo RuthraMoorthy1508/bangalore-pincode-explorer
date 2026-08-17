@@ -1,0 +1,15 @@
+{
+  "name": "bangalore-pincode-explorer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bangalore-pincode-explorer": "file:..",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
